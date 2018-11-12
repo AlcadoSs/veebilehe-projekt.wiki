@@ -1,5 +1,5 @@
 Tere tulemast õllesõprade wikisse!
 
 Oskar Randmer
-Risto Teesaar
+Risto Teessar
 Cornelia Tšaplõgin
