@@ -7,4 +7,5 @@
 * CSS'iga asjade paika ajamine
 * Javascripitiga HTML-i muutmine
 ## Cornelia:
-* 
+* HTML oli okey, kõik peale selle oli kurb
+* ülehindasin saadavat infot õllest
