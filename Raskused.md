@@ -1,4 +1,4 @@
-
+Üldine probleem on see, et nutiseadmetes see taustapilt hästi ei toimi.
 ## Risto:
 * Oli raskusi et saada CSS'is vahed ja värgid õigeks.
 * Hetkel on Javascriptiga veel raskusi.
